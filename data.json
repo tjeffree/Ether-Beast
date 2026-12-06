@@ -1,8 +1,8 @@
 {
   "Level": 18,
-  "Total_XP": 15521,
-  "Last_Fed_Timestamp": "2026-12-06T12:14:00Z",
-  "Total_Devices_Eaten": 9225,
+  "Total_XP": 15532,
+  "Last_Fed_Timestamp": "2026-12-06T13:10:38Z",
+  "Total_Devices_Eaten": 9236,
   "form": "firewall_drake",
   "form_name": "Firewall Drake",
   "sprite": 9,
@@ -17,7 +17,7 @@
   "diet": {
     "wifi_ap": 1188,
     "wifi_client": 363,
-    "ble": 7672,
+    "ble": 7683,
     "wearable": 2
   },
   "scars": 2,
@@ -35,7 +35,7 @@
     "xp_gained": 2,
     "combo": 1
   },
-  "forage_cycles": 3572,
-  "battery": 51,
-  "synced_at": "2026-12-06T12:14:00Z"
+  "forage_cycles": 3578,
+  "battery": 48,
+  "synced_at": "2026-12-06T13:10:38Z"
 }
